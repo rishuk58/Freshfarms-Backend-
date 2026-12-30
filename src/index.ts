@@ -85,8 +85,8 @@ app.use((err: any, _req: express.Request, res: express.Response, _next: express.
 async function main() {
   // verify DB connectivity
   await pool.query('SELECT 1')
-  app.listen(config.port, () => {
-    console.log(`FreshFarms API running on http://localhost:${config.port}/api`)
+  app.listen(config.port, '0.0.0.0', () => {
+    console.log(`FreshFarms API running on http://0.0.0.0:${config.port}/api`)
   })
 
   // auto-deliver: items stuck in shipped/out_for_delivery beyond site.autoDeliverDays

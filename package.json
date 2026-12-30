@@ -8,6 +8,8 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "seed": "tsx src/seed.ts",
+    "db:init": "tsx src/scripts/initDb.ts",
+    "db:key": "tsx src/scripts/fetchDbPublicKey.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

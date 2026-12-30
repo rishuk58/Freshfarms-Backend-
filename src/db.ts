@@ -10,6 +10,8 @@ export const pool = mysql.createPool({
   waitForConnections: true,
   connectionLimit: 10,
   namedPlaceholders: false,
+  ssl: config.db.ssl,
+  serverPublicKey: config.db.serverPublicKey,
 })
 
 export async function query<T = any>(sql: string, params: any[] = []): Promise<T[]> {
